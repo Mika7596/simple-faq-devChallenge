@@ -33,7 +33,7 @@ section{
 h2{
     font-weight: 600;
 }
-section ol{
+section ol, section ul{
     padding-left: 25px;
     margin: 25px 0;
 }
