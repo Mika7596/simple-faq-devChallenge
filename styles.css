@@ -40,3 +40,7 @@ section ol, section ul{
 section p, section li {
     margin-top: 10px;
 }
+a{
+    text-decoration: none;
+    color: #4E80EE;
+}
